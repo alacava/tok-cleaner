@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+alembic
+pydantic
+pydantic-settings
+celery
+redis
+requests
+python-multipart
+# Potential scraping libraries
+TikTokApi
+playwright
+passlib[bcrypt]
+python-jose[cryptography]
+aiohttp
+python-multipart
+email-validator
+bcrypt==3.2.2
+httpx
